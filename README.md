@@ -40,7 +40,7 @@ I build tools and monitoring environments to practice troubleshooting, observabi
 | [**My-Bashkit**](https://github.com/flavdotexe/My-Bashkit) | A collection of Linux automation, network observability, system administration, and defensive security tools. |
 | [**Network Supervisor**](https://github.com/flavdotexe/My-Bashkit/tree/main/network-supervisor) | Prometheus and Grafana monitoring for SSH activity, DNS security, port exposure, VPN status, hotspot clients, and virtual networks. |
 | [**SSH Sentinel**](https://github.com/flavdotexe/My-Bashkit/tree/main/ssh-sentinel) | Cowrie SSH honeypot, hardened SSH access, Fail2ban, nftables, and security telemetry in a cloud-hosted lab. |
-| [**SecOps Toolkit**](https://github.com/flavdotexe/My-Bashkit/tree/main/ssh-sentinel) | Bash-based network diagnostics and administration using Nmap, NetworkManager, DNS management, and nftables rule management. |
+| [**SecOps Toolkit**](https://github.com/flavdotexe/My-Bashkit/tree/main/SecOps-toolkit) | Bash-based network diagnostics and administration using Nmap, NetworkManager, DNS management, and nftables rule management. |
 | [**DNS Sinkhole**](https://github.com/flavdotexe/My-Bashkit/tree/main/dns-sinkhole) | Local DNS filtering lab using dnsmasq and systemd-resolved to explore defensive DNS controls. |
 
 > Some projects are labs or works in progress. I document what I build, test, and learn.
@@ -52,13 +52,9 @@ I build tools and monitoring environments to practice troubleshooting, observabi
 - Linux security hardening and Blue Team practices
 - Cloud networking and infrastructure automation
 
-### Beyond the terminal
-
-Arch Linux, midwest emo, math rock, and open-source culture.
-
 ### Get in touch
 
-Find me on [Discord](https://discord.com/users/851173858894544957) or [X](https://x.com/loucohost3000) for technical discussions and open-source collaboration. See what I listen to on [Spotify](https://open.spotify.com/user/314krmijxyw73bavbcc6dixdfbd4?si=41dc30fc5af3498a).
+Find me on [Discord](https://discord.com/users/851173858894544957) or [X](https://x.com/loucohost3000) for technical discussions and open-source collaboration.
 
 ---
 
